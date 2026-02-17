@@ -3,6 +3,7 @@
   "version": "1.0.0",
   "description": "A lightweight universal vanilla JS spinner for React, Vue, Angular, and plain JS.",
   "main": "dist/index.cjs.js",
+  "type": "module",
   "module": "dist/index.esm.js",
   "types": "dist/index.d.ts",
   "keywords": [

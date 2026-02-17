@@ -1,17 +1,25 @@
 {
-  "name": "truespinner",
+  "name": "true-spinner",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "A lightweight universal vanilla JS spinner for React, Vue, Angular, and plain JS.",
+  "main": "dist/index.cjs.js",
+  "module": "dist/index.esm.js",
+  "types": "dist/index.d.ts",
+  "keywords": [
+    "spinner",
+    "loader",
+    "vanilla",
+    "react",
+    "vue",
+    "angular"
+  ],
+  "license": "MIT",
+  "sideEffects": false,
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "build": "rollup -c"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "type": "commonjs",
   "devDependencies": {
-    "@rollup/plugin-node-resolve": "^16.0.3",
+    "@rollup/plugin-node-resolve": "^15.3.1",
     "rollup": "^4.57.1"
   }
 }
